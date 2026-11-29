@@ -1,0 +1,32 @@
+# Shekhawat Packers
+
+> Shekhawat Packers is a wholesale packing-material supplier serving customers in Gandhi Nagar, Delhi, India.
+
+## Business Overview
+
+Shekhawat Packers supplies packaging and packing materials for businesses and customers in Gandhi Nagar, Delhi.
+
+## Products
+
+- Corrugated boxes
+- Custom-printed corrugated boxes
+- Jute bags (bore)
+- Plastic bags (bore)
+- Sutli (packing twine)
+- Packing tapes
+- Permanent markers
+- Rubber bands
+
+## Website
+
+- Homepage: https://shekhawat-packers.netlify.app/
+
+## Location and Service Area
+
+- Gandhi Nagar, Delhi, India
+- Service area: Gandhi Nagar, Delhi
+
+## Notes
+
+For current product availability, pricing, custom printing options, and orders, contact the business through its website.
+
